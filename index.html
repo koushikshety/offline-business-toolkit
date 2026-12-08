@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Offline Business & Office Toolkit — Pay Once, Own Forever</title>
+<style>
+  :root { --bg:#0b1120; --card:#131c31; --border:#25324d; --text:#f8fafc; --muted:#94a3b8; --accent:#3b82f6; --ok:#22c55e; --warn:#f59e0b; }
+  * { box-sizing:border-box; margin:0; padding:0; font-family:system-ui,-apple-system,sans-serif; }
+  body { background:var(--bg); color:var(--text); line-height:1.55; padding:18px; }
+  .wrap { max-width:980px; margin:0 auto; }
+  .hero { text-align:center; padding:34px 14px 26px; }
+  .pill { display:inline-block; background:#1e3a8a; color:#bfdbfe; font-size:.78rem; font-weight:700; padding:4px 12px; border-radius:99px; margin-bottom:12px; }
+  h1 { font-size:clamp(1.65rem,4vw,2.5rem); line-height:1.2; margin-bottom:10px; }
+  .sub { color:var(--muted); max-width:640px; margin:0 auto 20px; font-size:.98rem; }
+  .cta-row { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+  a.btn, button.btn { display:inline-block; text-decoration:none; border:none; border-radius:8px; padding:11px 18px; font-weight:700; font-size:.92rem; cursor:pointer; }
+  .btn-india { background:var(--ok); color:#052e16; }
+  .btn-global { background:var(--accent); color:#fff; }
+  .btn-sec { background:#1e293b; color:#e2e8f0; border:1px solid var(--border); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:14px; margin:22px 0; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px; display:flex; flex-direction:column; justify-content:space-between; }
+  .card h2 { font-size:1.08rem; margin-bottom:8px; }
+  .card p { color:var(--muted); font-size:.88rem; margin-bottom:12px; }
+  .card ul { margin:0 0 14px 18px; font-size:.85rem; color:#cbd5e1; }
+  .price { font-size:1.15rem; font-weight:800; margin-bottom:10px; }
+  .price span { font-size:.8rem; color:var(--muted); font-weight:500; }
+  .demo-box { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px; margin:24px 0; }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+  .tab { background:#0b1120; color:var(--muted); border:1px solid var(--border); border-radius:6px; padding:7px 12px; font-size:.84rem; font-weight:600; cursor:pointer; }
+  .tab.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .preview { background:#0b1120; border:1px solid var(--border); border-radius:8px; padding:14px; font-size:.86rem; }
+  .lock-note { margin-top:10px; font-size:.8rem; color:var(--warn); }
+  table { width:100%; border-collapse:collapse; font-size:.82rem; margin-top:8px; }
+  th, td { border-bottom:1px solid var(--border); padding:6px 8px; text-align:left; }
+  .faq { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px; margin:22px 0; }
+  .faq h3 { font-size:.96rem; margin:12px 0 4px; }
+  .faq p { font-size:.86rem; color:var(--muted); }
+  footer { text-align:center; color:var(--muted); font-size:.8rem; padding:20px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div class="pill">100% Offline • Single-File HTML Tools • Zero Subscriptions</div>
+    <h1>Offline Business & Office Toolkit (v1.0)</h1>
+    <p class="sub">Three lightweight, privacy-first browser utilities that run directly on your phone or PC without logins, cloud uploads, or monthly fees.</p>
+    <div class="cta-row">
+      <a class="btn btn-india" data-link="bundleIndia" href="#buy">Buy 3-Tool Bundle — ₹249 (UPI)</a>
+      <a class="btn btn-global" data-link="bundleGlobal" href="#buy">Buy Globally — $9 (USD)</a>
+      <a class="btn btn-sec" href="#demo">Try Live Preview</a>
+    </div>
+  </section>
+
+  <section class="grid" id="buy">
+    <div class="card">
+      <div>
+        <h2>1. CSV Diff & Cleaner Pro</h2>
+        <p>Compare two CSV/Excel datasets locally without uploading private company data online.</p>
+        <ul>
+          <li>Flags missing IDs & duplicate rows instantly</li>
+          <li>Auto-trims spaces & fixes formatting</li>
+          <li>1-click Excel-ready CSV export & TSV copy</li>
+        </ul>
+      </div>
+      <div>
+        <div class="price">₹129 <span>/ $5 Global</span></div>
+        <div class="cta-row" style="justify-content:flex-start;">
+          <a class="btn btn-india" style="padding:8px 12px;font-size:.82rem;" data-link="csvIndia" href="#">India UPI</a>
+          <a class="btn btn-global" style="padding:8px 12px;font-size:.82rem;" data-link="csvGlobal" href="#">Global USD</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div>
+        <h2>2. GST Invoice & Payment Tracker</h2>
+        <p>Generate print-ready tax invoices and track Paid vs. Pending bills offline.</p>
+        <ul>
+          <li>Auto-calculates CGST+SGST, IGST, or 0%</li>
+          <li>Saves business profile, UPI ID & ledger locally</li>
+          <li>Print PDF, WhatsApp summary & JSON backup</li>
+        </ul>
+      </div>
+      <div>
+        <div class="price">₹129 <span>/ $5 Global</span></div>
+        <div class="cta-row" style="justify-content:flex-start;">
+          <a class="btn btn-india" style="padding:8px 12px;font-size:.82rem;" data-link="gstIndia" href="#">India UPI</a>
+          <a class="btn btn-global" style="padding:8px 12px;font-size:.82rem;" data-link="gstGlobal" href="#">Global USD</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div>
+        <h2>3. Reply & Shift Handoff Builder</h2>
+        <p>Build consistent customer replies and clean end-of-shift handoff summaries in seconds.</p>
+        <ul>
+          <li>Custom templates with dynamic fields</li>
+          <li>Auto-cleans broken spacing on copy</li>
+          <li>Timestamped shift log + JSON backup</li>
+        </ul>
+      </div>
+      <div>
+        <div class="price">₹99 <span>/ $4 Global</span></div>
+        <div class="cta-row" style="justify-content:flex-start;">
+          <a class="btn btn-india" style="padding:8px 12px;font-size:.82rem;" data-link="replyIndia" href="#">India UPI</a>
+          <a class="btn btn-global" style="padding:8px 12px;font-size:.82rem;" data-link="replyGlobal" href="#">Global USD</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo-box" id="demo">
+    <h2 style="font-size:1.15rem;">Interactive Sample Preview</h2>
+    <p style="color:var(--muted);font-size:.86rem;">Switch tabs to preview sample outputs from all three offline tools.</p>
+    <div class="tabs">
+      <button class="tab active" data-tab="csv">CSV Diff Preview</button>
+      <button class="tab" data-tab="gst">GST Invoice Preview</button>
+      <button class="tab" data-tab="reply">Reply & Handoff Preview</button>
+    </div>
+    <div class="preview" id="previewArea"></div>
+    <div class="lock-note">Export, Print PDF, Local Save, and Unlimited Custom Templates are included in the full downloadable ZIP.</div>
+  </section>
+
+  <section class="faq">
+    <h2 style="font-size:1.1rem;">Frequently Asked Questions</h2>
+    <h3>How do I run the files after buying?</h3>
+    <p>Unzip the downloaded folder and double-click or tap any .html file. It opens directly in Chrome, Edge, Brave, or Safari on Windows, Mac, or Android.</p>
+    <h3>Does my data leave my device?</h3>
+    <p>Never. All three files contain zero external tracking scripts and store everything strictly inside your own browser with 1-click JSON backup.</p>
+    <h3>What is included in the 3-Tool Bundle?</h3>
+    <p>All three full .html tools plus a quick-start README.txt inside one ZIP archive, with one-time payment and lifetime offline access.</p>
+  </section>
+
+  <footer>Offline Business & Office Toolkit • Instant Digital Download</footer>
+</div>
+
+<script>
+// UPDATE THESE URLS IN STEPS 4 AND 5
+const LINKS = {
+  bundleIndia: "#storefront-coming-soon",
+  bundleGlobal: "#gumroad-coming-soon",
+  csvIndia: "#storefront-coming-soon",
+  csvGlobal: "#gumroad-coming-soon",
+  gstIndia: "#storefront-coming-soon",
+  gstGlobal: "#gumroad-coming-soon",
+  replyIndia: "#storefront-coming-soon",
+  replyGlobal: "#gumroad-coming-soon"
+};
+
+document.querySelectorAll("[data-link]").forEach(a => {
+  const url = LINKS[a.dataset.link];
+  if (url && !url.startsWith("#")) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
+});
+
+const DEMOS = {
+  csv: '<strong>Sample Audit Result (4 rows scanned):</strong>' +
+    '<table>' +
+    '<tr><th>Status</th><th>OrderID</th><th>Client</th><th>Amount</th></tr>' +
+    '<tr style="background:rgba(34,197,94,.14)"><td>MATCH</td><td>ORD-101</td><td>Aarav Traders</td><td>4500</td></tr>' +
+    '<tr style="background:rgba(245,158,11,.2)"><td>DUP</td><td>ORD-102</td><td>Meera Labs</td><td>3200</td></tr>' +
+    '<tr style="background:rgba(239,68,68,.2)"><td>MISSING</td><td>ORD-104</td><td>Kiran Studio</td><td>1800</td></tr>' +
+    '</table>',
+  gst: '<strong>Sample Invoice INV-001 (Intra-State 18% GST):</strong>' +
+    '<table>' +
+    '<tr><th>Item</th><th>Qty</th><th>Rate</th><th>Amount</th></tr>' +
+    '<tr><td>Consulting / Design Service</td><td>1</td><td>₹2,500.00</td><td>₹2,500.00</td></tr>' +
+    '</table>' +
+    '<div style="margin-top:8px;color:#cbd5e1;">Subtotal: ₹2,500.00 • CGST (9%): ₹225.00 • SGST (9%): ₹225.00 • <strong>Grand Total: ₹2,950.00</strong></div>',
+  reply: '<strong>Generated Customer Reply (Auto-Normalized):</strong>' +
+    '<pre style="margin-top:8px;white-space:pre-wrap;color:#cbd5e1;font-family:inherit;">' +
+    'Subject: Update on Reference REQ-4082\n\n' +
+    'Hello Priya,\n\n' +
+    'Thank you for reaching out. Here is the latest update for Reference REQ-4082:\n' +
+    'Verified and forwarded to the processing team.\n\n' +
+    'Best regards,\n' +
+    'Customer Support Team</pre>'
+};
+
+const area = document.getElementById("previewArea");
+function showTab(key) {
+  area.innerHTML = DEMOS[key];
+  document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.tab === key));
+}
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)));
+showTab("csv");
+</script>
+</body>
+</html>
